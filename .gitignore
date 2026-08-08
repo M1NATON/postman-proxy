@@ -1,0 +1,18 @@
+# секреты и личные данные — НЕ коммитить
+.env
+.env.*
+!.env.example
+accounts.json
+accounts.*.json
+!accounts.example.json
+
+# рантайм-состояние
+stats.json
+postman-proxy-debug.log
+postman-proxy-debug.log.old
+*.log
+
+# система
+node_modules/
+.DS_Store
+Thumbs.db

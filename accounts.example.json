@@ -1,0 +1,22 @@
+{
+  "accounts": [
+    {
+      "id": "default",
+      "name": "Default",
+      "enabled": true,
+      "token": "ЗАМЕНИТЕ_НА_ВАШ_X_ACCESS_TOKEN",
+      "workspaceId": "ЗАМЕНИТЕ_НА_ВАШ_WORKSPACE_ID",
+      "folder": null,
+      "models": [
+        "GPT_56_SOL",
+        "CLAUDE_OPUS_48_BEDROCK"
+      ],
+      "options": {
+        "enableWebAccess": true,
+        "autoRun": false,
+        "thinkingLevel": "high",
+        "failover": true
+      }
+    }
+  ]
+}
